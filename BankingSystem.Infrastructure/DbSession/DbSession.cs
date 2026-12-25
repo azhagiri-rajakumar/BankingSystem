@@ -3,7 +3,7 @@ using Microsoft.Data.SqlClient;
 using System.Data;
 using System.Data.Common;
 
-namespace BankingSystem.Infrastructure
+namespace BankingSystem.Infrastructure.DbSession
 {
     public class DbSession(string connectionString) : IUnitOfWork, IAsyncDisposable
     {
