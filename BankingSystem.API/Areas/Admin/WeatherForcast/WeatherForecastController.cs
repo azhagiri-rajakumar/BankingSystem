@@ -1,7 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace BankingSystem.API.Controllers
+namespace BankingSystem.API.Areas.Admin.WeatherForcast
 {
+    [Area("Admin")]
     [ApiController]
     [Route("[controller]")]
     public class WeatherForecastController : ControllerBase
